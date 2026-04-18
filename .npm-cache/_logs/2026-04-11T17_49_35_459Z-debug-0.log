@@ -1,0 +1,30 @@
+0 verbose cli /usr/local/bin/node /usr/local/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.16.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/asv/Desktop/Projects/Codex test/levantar solutions/mobile-prototype/.npmrc
+5 silly config load:file:/Users/asv/.npmrc
+6 verbose config error loading user config Error: EISDIR: illegal operation on a directory, read
+6 verbose config     at async readFileHandle (node:internal/fs/promises:549:24)
+6 verbose config     at async #loadFile (/usr/local/lib/node_modules/npm/node_modules/@npmcli/config/lib/index.js:589:5)
+6 verbose config     at async Config.load (/usr/local/lib/node_modules/npm/node_modules/@npmcli/config/lib/index.js:250:5)
+6 verbose config     at async #load (/usr/local/lib/node_modules/npm/lib/npm.js:98:5)
+6 verbose config     at async Npm.load (/usr/local/lib/node_modules/npm/lib/npm.js:80:14)
+6 verbose config     at async module.exports (/usr/local/lib/node_modules/npm/lib/cli/entry.js:42:37) {
+6 verbose config   errno: -21,
+6 verbose config   code: 'EISDIR',
+6 verbose config   syscall: 'read'
+6 verbose config }
+7 silly config load:file:/usr/local/etc/npmrc
+8 verbose title npm exec tsc --noEmit
+9 verbose argv "exec" "--" "tsc" "--noEmit"
+10 verbose logfile logs-max:10 dir:/Users/asv/Desktop/Projects/Codex test/levantar solutions/.npm-cache/_logs/2026-04-11T17_49_35_459Z-
+11 verbose logfile /Users/asv/Desktop/Projects/Codex test/levantar solutions/.npm-cache/_logs/2026-04-11T17_49_35_459Z-debug-0.log
+12 silly logfile start cleaning logs, removing 1 files
+13 silly logfile done cleaning log files
+14 verbose cwd /Users/asv/Desktop/Projects/Codex test/levantar solutions/mobile-prototype
+15 verbose os Darwin 25.3.0
+16 verbose node v22.16.0
+17 verbose npm  v10.9.2
+18 verbose exit 0
+19 info ok
